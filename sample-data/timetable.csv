@@ -1,0 +1,25 @@
+Date,Time,Branch,SubjectCode,SubjectName
+2026-04-13,09:00 AM,CS,CS301,Data Structures
+2026-04-13,10:00 AM,CS,CS302,Algorithms
+2026-04-13,02:00 PM,IT,IT305,Web Development
+2026-04-13,03:00 PM,IT,IT401,Database Systems
+2026-04-14,09:00 AM,EC,EC201,Digital Electronics
+2026-04-14,10:00 AM,EC,EC202,Signals & Systems
+2026-04-14,02:00 PM,ME,ME305,Thermodynamics
+2026-04-14,03:00 PM,ME,ME401,Fluid Mechanics
+2026-04-15,09:00 AM,CE,CE301,Structural Analysis
+2026-04-15,10:00 AM,CE,CE302,Soil Mechanics
+2026-04-15,02:00 PM,AI,AI401,Machine Learning
+2026-04-15,03:00 PM,AI,AI402,Deep Learning
+2026-04-16,09:00 AM,CS,CS303,Operating Systems
+2026-04-16,10:00 AM,CS,CS304,Computer Networks
+2026-04-16,02:00 PM,IT,IT402,Software Engineering
+2026-04-16,03:00 PM,IT,IT403,Cloud Computing
+2026-04-17,09:00 AM,EC,EC303,Microprocessors
+2026-04-17,10:00 AM,EC,EC304,VLSI Design
+2026-04-17,02:00 PM,ME,ME402,Heat Transfer
+2026-04-17,03:00 PM,ME,ME403,Power Systems
+2026-04-18,09:00 AM,EE,EE301,Power Electronics
+2026-04-18,10:00 AM,EE,EE302,Control Systems
+2026-04-18,02:00 PM,CH,CH301,Chemical Processes
+2026-04-18,03:00 PM,CH,CH302,Organic Chemistry

@@ -1,0 +1,9 @@
+branchCode,collegeCode,rollStart,rollEnd,year,examCenter,examType
+CS,1234,1,50,24,Main Campus - Block A,MID SEMESTER EXAM
+IT,1234,1,45,24,Main Campus - Block A,MID SEMESTER EXAM
+EC,1234,1,48,24,Main Campus - Block B,MID SEMESTER EXAM
+ME,1234,1,42,24,Main Campus - Block B,MID SEMESTER EXAM
+CE,1234,1,40,24,Main Campus - Block C,MID SEMESTER EXAM
+AI,1234,1,35,24,Main Campus - Block C,MID SEMESTER EXAM
+EE,1234,1,38,24,Main Campus - Block D,MID SEMESTER EXAM
+CH,1234,1,32,24,Main Campus - Block D,MID SEMESTER EXAM
