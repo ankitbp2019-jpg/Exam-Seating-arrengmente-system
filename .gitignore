@@ -1,0 +1,19 @@
+
+# Root‑level ignore file – applies to both client and server
+# -------------------------------------------------------
+# Node modules for each sub‑project
+client/node_modules/
+server/node_modules/
+
+# Local environment files (never commit secrets)
+*.env
+*.env.*
+
+# Vite build output (only needed for local dev)
+client/dist/
+
+# Server runtime uploads (generated at runtime)
+server/uploads/
+
+# Log files / temporary data
+*.log
