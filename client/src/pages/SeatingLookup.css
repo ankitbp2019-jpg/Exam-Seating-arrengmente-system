@@ -1,0 +1,446 @@
+.seating-lookup-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e1b4b 0%, #0f0c1b 100%);
+  color: #f8fafc;
+  padding: 40px 20px;
+  font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+.lookup-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.lookup-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.lookup-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.glowing-text {
+  background: linear-gradient(135deg, #ffd700 0%, #ff8c00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 10px rgba(255, 215, 0, 0.2));
+}
+
+.lookup-header p {
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+
+/* Search Form */
+.lookup-search-form {
+  display: flex;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 8px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+.lookup-search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 12px 24px;
+  color: #fff;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  outline: none;
+}
+
+.lookup-search-input::placeholder {
+  color: #64748b;
+}
+
+.lookup-search-btn {
+  background: linear-gradient(135deg, #ffd700 0%, #ff8c00 100%);
+  color: #0f0c1b;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.lookup-search-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+}
+
+.lookup-search-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Error Message */
+.lookup-error-msg {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 16px;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 12px;
+  color: #fca5a5;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* Results Badge */
+.student-badge {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 12px 24px;
+  border-radius: 50px;
+  display: inline-block;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 1.05rem;
+}
+
+.student-badge strong {
+  color: #ffd700;
+}
+
+/* Dashboard Layout Grid */
+.lookup-layout-grid {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 32px;
+}
+
+@media (max-width: 900px) {
+  .lookup-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Exams Panel */
+.exams-panel {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 24px;
+  backdrop-filter: blur(20px);
+}
+
+.exams-panel h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 12px;
+}
+
+.exam-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.exam-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.exam-card:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateX(4px);
+}
+
+.exam-card.active {
+  background: rgba(255, 215, 0, 0.05);
+  border-color: #ffd700;
+  box-shadow: 0 4px 20px rgba(255, 215, 0, 0.1);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.subject-code {
+  font-weight: 700;
+  color: #38bdf8;
+  font-size: 0.95rem;
+}
+
+.exam-session {
+  font-size: 0.75rem;
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.exam-card.active .exam-session {
+  background: rgba(255, 215, 0, 0.2);
+  color: #ffd700;
+}
+
+.subject-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.exam-card.active .room-name strong {
+  color: #ffd700;
+}
+
+/* Visuals Panel */
+.visuals-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Seating Ticket Card */
+.seating-ticket-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 24px;
+  backdrop-filter: blur(20px);
+  position: relative;
+  overflow: hidden;
+}
+
+.seating-ticket-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, #ffd700, #ff8c00);
+}
+
+.ticket-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #ffd700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ticket-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ticket-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ticket-item .lbl {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ticket-item .val {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.ticket-row-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.valHighlight {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #38bdf8;
+  line-height: 1;
+}
+
+.valHighlight.yellow {
+  color: #ffd700;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+/* Room Layout Card */
+.room-layout-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 28px;
+  backdrop-filter: blur(20px);
+}
+
+.room-layout-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.room-layout-subtitle {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 24px;
+}
+
+/* Room Grid Display */
+.lookup-room-grid {
+  background: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.room-front {
+  width: 100%;
+  max-width: 400px;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.03);
+  text-align: center;
+  padding: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 32px;
+  border-radius: 6px;
+}
+
+.lookup-grid-scroll {
+  width: 100%;
+  overflow-x: auto;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 12px;
+}
+
+.lookup-grid-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: fit-content;
+}
+
+.lookup-row {
+  display: flex;
+  gap: 8px;
+}
+
+.lookup-seat-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  position: relative;
+  transition: all 0.2s;
+  cursor: help;
+}
+
+.lookup-seat-box.empty {
+  opacity: 0.3;
+}
+
+.lookup-seat-box.occupied {
+  color: #000;
+  font-weight: 600;
+}
+
+.lookup-seat-box .seat-num {
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.lookup-seat-box .roll-hint {
+  font-size: 0.6rem;
+  opacity: 0.8;
+}
+
+.lookup-seat-box .branch-hint {
+  font-size: 0.55rem;
+  opacity: 0.7;
+}
+
+/* My Seat Glowing Highlight */
+.lookup-seat-box.highlighted-my-seat {
+  background: linear-gradient(135deg, #ffd700 0%, #ff8c00 100%);
+  color: #0f0c1b;
+  font-weight: bold;
+  border-color: #ffd700;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+  z-index: 10;
+  transform: scale(1.1);
+}
+
+.highlighted-my-seat .seat-num {
+  font-size: 1rem;
+}
+
+/* Gimmick Pulse Animation for My Seat */
+.seat-pulse-ring {
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  border: 2px solid #ffd700;
+  border-radius: 12px;
+  animation: pulse-glowing 2s infinite;
+  pointer-events: none;
+}
+
+@keyframes pulse-glowing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
